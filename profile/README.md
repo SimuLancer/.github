@@ -9,4 +9,4 @@
 
 **Documentation:** [simulancer.github.io/simulancer](https://simulancer.github.io/simulancer/), with a tutorial, the model format, the methods, the HTTP API, and [why it exists](https://simulancer.github.io/simulancer/why/).
 
-Licensed under Apache 2.0 or MIT, at your option. Questions, bugs and ideas go to the [issue tracker](https://github.com/SimuLancer/simulancer/issues).
+SimuLancer is licensed under Apache 2.0 or MIT, at your option; simulancer-python under MIT. Questions, bugs and ideas go to the [issue tracker](https://github.com/SimuLancer/simulancer/issues).
