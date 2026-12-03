@@ -5,7 +5,7 @@
 | Repository | What it is |
 |---|---|
 | [**simulancer**](https://github.com/SimuLancer/simulancer) | The app: a Rust simulation engine, a command line, and a web app to model, run, animate and compare scenarios. Releases for Linux, Windows and macOS, and a Docker image. |
-| [**simulancer-python**](https://github.com/SimuLancer/simulancer-python) | A Python package to design production lines, machine speeds and the buffers between them, by the V-graph, with SimuLancer as its engine. Being rebuilt from `siamese-optimizer`. |
+| [**simulancer-python**](https://github.com/SimuLancer/simulancer-python) | SimuLancer from Python (`pip install simulancer`): run and compare models from a notebook or a script, with results as pandas DataFrames. Formerly `siamese-optimizer`. |
 
 **Documentation:** [simulancer.github.io/simulancer](https://simulancer.github.io/simulancer/), with a tutorial, the model format, the methods, the HTTP API, and [why it exists](https://simulancer.github.io/simulancer/why/).
 
